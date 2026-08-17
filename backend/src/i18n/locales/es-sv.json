@@ -26,7 +26,7 @@
   "taxSummaryHeading": "Resumen de Impuestos",
   "taxableLabel": "Gravable",
   "taxAmountLabel": "Valor del Impuesto",
-  "taxIdLabel": "NIT / ID Fiscal",
+  "taxIdLabel": "NRC",
   "outstandingBalanceLabel": "Saldo Pendiente",
   "paymentInformationHeading": "Información de Pago",
   "paymentMethodsLabel": "Métodos de Pago",
@@ -35,5 +35,5 @@
   "bankAccountPrefix": "Banco:",
   "paymentTermsLabel": "Términos de Pago",
   "notesHeading": "Notas",
-  "thankYouNote": "¡Muchas gracias por preferirnos!"
+  "thankYouNote": "¡Gracias por preferirnos!"
 }
