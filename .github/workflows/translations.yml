@@ -3,11 +3,11 @@ name: Check translation files
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [prod]
     paths:
       - frontend/src/lib/i18n/locales/*
   pull_request:
-    branches: [main]
+    branches: [prod]
     paths:
       - frontend/src/lib/i18n/locales/*
 
